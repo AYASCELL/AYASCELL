@@ -13,7 +13,7 @@
 
 <!-- HAKKINDA KISMI -->
 <p align="center">
-  Kendi halinde kod yazan, iz bırakan dijital deneyimler yaratmayı ve projeler geliştirmeyi seven bir geliştiriciyim. Ana bilgisayarım olan Dell G15 5530 (i7 13650HX, RTX 4060, 16GB DDR5) üzerinde hem Arch Linux hem Pika OS hemde Windows 10 kullanarak projeler geliştiriyorum.
+  Kendi halinde kod yazan, iz bırakan dijital deneyimler yaratmayı ve projeler geliştirmeyi seven bir geliştiriciyim. Ana bilgisayarım olan Dell G15 5530 (i7 13650HX, RTX 4060, 16GB DDR5) üzerinde hem Arch Linux hemde Windows 11 kullanarak projeler geliştiriyorum.
 </p>
 
 <!-- SOSYAL MEDYA/İLETİŞİM BUTONLARI (SİYAH ZEMİN, ALTIN LOGO) -->
@@ -31,7 +31,6 @@
 <!-- PROJELER KISMI -->
 ## 📂 Öne Çıkan Projelerim
 
-- 🐧 **[Ayas OS](https://github.com/AYASCELL/Ayas):** Geliştirilmeye başlanmış Linux tabanlı işletim sistemi.
 - ⚡ **[Ayascell PC Optimizer](https://github.com/AYASCELL/AYASCELL-PC-Optimizer):** Windows PC'niz için gelişmiş, C# ve .NET tabanlı optimizasyon ve temizlik aracı.
 - 📦 **[AUR Store](https://github.com/AYASCELL/AUR-STORE):** Arch Linux kullanıcıları için geliştirilmiş modern ve kullanıcı dostu Python tabanlı paket yöneticisi.
 
@@ -44,8 +43,7 @@
 <div align="center">
   <br>
   <img src="https://img.shields.io/badge/Arch_Linux-0A0A0A?style=for-the-badge&logo=archlinux&logoColor=D4AF37" height="40" />
-  <img src="https://img.shields.io/badge/Windows_10-0A0A0A?style=for-the-badge&logo=windows11&logoColor=D4AF37" height="40" />
-  <img src="https://img.shields.io/badge/Pika_OS-0A0A0A?style=for-the-badge&logo=pikaos&logoColor=D4AF37" height="40" />
+  <img src="https://img.shields.io/badge/Windows_11-0A0A0A?style=for-the-badge&logo=windows11&logoColor=D4AF37" height="40" />
 </div>
 
 ### 💻 Diller ve Frameworkler
