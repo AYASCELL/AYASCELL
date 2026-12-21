@@ -33,15 +33,15 @@
 
 Yayınladığım mobil uygulamalar, web platformları, oyunlar ve açık kaynaklı sistem yazılımları:
 
-- 🕌 **[Ezan Vakti: Namaz & Kıble](https://play.google.com/store/apps/details?id=com.ayascell.ezanvakti):** İnternetsiz namaz vakitleri, ezan alarmı, Kur'an-ı Kerim, kıble pusulası, Ramazan imsakiyesi ve zikirmatik sunan hafif mobil uygulama. `Android` `Google Play`
-- 🌐 **[AyasProg](http://ayasprog.ayascell.com/):** Açık kaynaklı, güvenilir ve ücretsiz yazılımları doğrudan geliştirici bağlantılarıyla sunan modern yazılım kütüphanesi. `Web Platform` `Open Source`
-- 🛠️ **[AyasTools](https://ayastools.ayascell.com/):** Kurulum gerektirmeyen PDF işlemleri, görsel dönüştürme ve geliştirici araçlarını tek çatı altında sunan web platformu. `Web App` `Zero-Install`
-- ⚡ **[Ayascell PC Optimizer](https://github.com/AYASCELL/AYASCELL-PC-Optimizer):** Windows sistemler için bellek boşaltma (RAM flush), gereksiz dosya temizliği ve başlangıç optimizasyonu sunan bakım aracı. `C#` `.NET` `WinAPI`
-- 🚀 **[Ayascell Game Booster](https://gamebooster.ayascell.com/):** Windows için oyun ve bellek optimizasyon uygulaması. `Windows` `Game Booster` `RAM`
-- 📦 **[AUR Store](https://github.com/AYASCELL/AUR-STORE):** Arch Linux kullanıcıları için AUR depolarındaki paketleri arama, derleme ve kurmayı kolaylaştıran grafiksel paket yöneticisi. `Python` `Arch Linux`
-- 🔒 **Ayascell Browser:** Gizlilik odaklı, hafif ve sade arayüzü ile hızlı gezinme deneyimi sağlayan masaüstü web tarayıcısı. `Browser Engine` `Privacy`
-- 🕹️ **[Neon Vanguard: Cyber Horde](https://pixidus.com/tr/game/neon-vanguard-cyber-horde):** Pixidus üzerinde yayınlanan aksiyon oyunu. `Game` `Pixidus`
-- 🗄️ **[Ayascell Archive](https://github.com/AYASCELL/Ayascell-Archive):** Ayascell proje ve araç arşivi. `GitHub` `Archive`
+- 🕌 **[Ezan Vakti: Namaz & Kıble](https://play.google.com/store/apps/details?id=com.ayascell.ezanvakti):** İnternetsiz namaz vakitleri, ezan alarmı, Kur'an-ı Kerim, kıble pusulası, Ramazan imsakiyesi ve zikirmatik sunan hafif mobil uygulama.
+- 🌐 **[AyasProg](http://ayasprog.ayascell.com/):** Açık kaynaklı, güvenilir ve ücretsiz yazılımları doğrudan geliştirici bağlantılarıyla sunan modern yazılım kütüphanesi.
+- 🛠️ **[AyasTools](https://ayastools.ayascell.com/):** Kurulum gerektirmeyen PDF işlemleri, görsel dönüştürme ve geliştirici araçlarını tek çatı altında sunan web platformu.
+- ⚡ **[Ayascell PC Optimizer](https://github.com/AYASCELL/AYASCELL-PC-Optimizer):** Windows sistemler için bellek boşaltma (RAM flush), gereksiz dosya temizliği ve başlangıç optimizasyonu sunan bakım aracı.
+- 🚀 **[Ayascell Game Booster](https://gamebooster.ayascell.com/):** Windows için oyun ve bellek optimizasyon uygulaması.
+- 📦 **[AUR Store](https://github.com/AYASCELL/AUR-STORE):** Arch Linux kullanıcıları için AUR depolarındaki paketleri arama, derleme ve kurmayı kolaylaştıran grafiksel paket yöneticisi.
+- 🔒 **Ayascell Browser:** Gizlilik odaklı, hafif ve sade arayüzü ile hızlı gezinme deneyimi sağlayan masaüstü web tarayıcısı.
+- 🕹️ **[Neon Vanguard: Cyber Horde](https://pixidus.com/tr/game/neon-vanguard-cyber-horde):** Pixidus üzerinde yayınlanan aksiyon oyunu.
+- 🗄️ **[Ayascell Archive](https://github.com/AYASCELL/Ayascell-Archive):** Ayascell proje ve araç arşivi.
 
 <br>
 
