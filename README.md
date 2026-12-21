@@ -65,10 +65,6 @@
 
 <br>
 
-<!-- HAREKETLİ ALT BİTİŞ -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=D4AF37&height=100&section=footer" />
-</div>
 <!-- GITHUB İSTATİSTİKLERİ (SİYAH & ALTIN KONSEPT) -->
 
 <div align="center">
@@ -83,3 +79,8 @@
 </div>
 
 <br>
+
+<!-- HAREKETLİ ALT BİTİŞ -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=D4AF37&height=100&section=footer" />
+</div>
